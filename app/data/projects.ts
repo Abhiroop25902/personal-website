@@ -11,6 +11,14 @@ type Project = {
 
 export const projects: Project[] = [
   {
+    title: "Abhiroop’s Codex Marketplace",
+    href: "https://github.com/Abhiroop25902/abhiroop-codex-marketplace",
+    dateTime: "2026-12",
+    displayDate: "Dec 2026",
+    description:
+      "A marketplace for Codex plugins. Its first plugin, Jev Router, helps choose lower-cost models for eligible subagent tasks.",
+  },
+  {
     title: "Recall",
     featured: true,
     href: "https://github.com/Abhiroop25902/recall",
