@@ -19,6 +19,20 @@ export const projects: Project[] = [
       "A marketplace for Codex plugins. Its first plugin, Jev Router, helps choose lower-cost models for eligible subagent tasks.",
   },
   {
+    title: "The Briar Stair",
+    href: "https://abhiroop25902.github.io/zen-5-copy/",
+    dateTime: "2026-12",
+    displayDate: "Dec 2026",
+    description:
+      "A top-down browser action game where you climb a tower as a Paladin or Wizard, with touch, keyboard, and controller support.",
+    supportingLinks: [
+      {
+        label: "Source",
+        href: "https://github.com/Abhiroop25902/zen-5-copy",
+      },
+    ],
+  },
+  {
     title: "Recall",
     featured: true,
     href: "https://github.com/Abhiroop25902/recall",
