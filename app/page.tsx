@@ -51,7 +51,7 @@ export default function Home() {
 
   return (
     <HomepageSurprise>
-      <main className="mx-auto min-h-svh w-full max-w-5xl flex-1 px-6 py-8 font-sans sm:px-8 sm:py-8">
+      <main className="mx-auto min-h-svh w-full max-w-5xl flex-1 px-6 py-12 font-sans sm:px-8 sm:py-16">
         <ProfileHeader />
         <HomepageSection
           title="In Print"
