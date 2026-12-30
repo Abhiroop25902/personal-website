@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function Writing() {
   return (
     <ArchivePage
-      title="Writing"
+      title="Writings"
       timelineLabel="Writing timeline"
       entries={posts.map(
         ({ href, publishedMonth, metadata: { title, description } }) => ({
