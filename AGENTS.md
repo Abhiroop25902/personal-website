@@ -19,7 +19,7 @@ Abhiroop Mukherjee's personal website and growing archive of projects, tools, ex
 ## Architecture and content
 
 - `app/page.tsx` composes `ProfileHeader`, `FeaturedProjects`, the archive link, and the gaming-channel note.
-- `app/projects/page.tsx` renders the full archive through `ProjectTimeline`.
+- `app/projects/page.tsx` and `app/writing/page.tsx` pass their entries to the shared timeline in `ArchivePage`.
 - `app/data/projects.ts` is the shared source of project content. Maintain its array manually in newest-first order; `featured` selects homepage entries.
 - Keep display dates explicit. `href` and `dateTime` are optional: entries without destinations use plain headings, and date ranges use plain text rather than invalid `<time>` values.
 - Use the main project website as `href` when one is supplied, otherwise its repository. Put additional source repositories and resources in labeled `supportingLinks`.
@@ -30,7 +30,7 @@ Abhiroop Mukherjee's personal website and growing archive of projects, tools, ex
 
 - Reuse the existing layout, Geist fonts, Tailwind theme tokens, and installed React Icons. Keep visual changes within the requested scope.
 - Shared styles and keyframes live in `app/globals.css`.
-- Timeline entries reveal once per entry per visit to `/projects`, including initially visible entries. Returning to a cached route starts a new visit.
+- Timeline entries reveal once per entry per visit to `/projects` or `/writing`, including initially visible entries. Returning to a cached route starts a new visit.
 - The observer's `seen` set is intentionally local to its effect. With `cacheComponents`, Next.js preserves routes but cleans up and recreates effects as routes become hidden or visible.
 - Preserve observer/listener cleanup and the guard against callbacks after cleanup. Supporting-link list items are not separate reveal targets.
 - Respect reduced motion, reveal focused entries immediately, retain visible keyboard focus, and keep content readable without JavaScript or IntersectionObserver support.

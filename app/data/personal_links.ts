@@ -1,4 +1,4 @@
-import {FaEnvelope, FaGithub, FaGoogleScholar, FaLinkedin} from "react-icons/fa6";
+import {FaEnvelope, FaGithub, FaGoogleScholar, FaLinkedin, FaYoutube} from "react-icons/fa6";
 import {TbFileCvFilled} from "react-icons/tb";
 
 export const personalLinks = [
@@ -21,6 +21,11 @@ export const personalLinks = [
         href: "https://scholar.google.com/citations?user=nMuXGfwAAAAJ&hl=en",
         label: "Google Scholar",
         icon: FaGoogleScholar,
+    },
+    {
+        href: "https://www.youtube.com/@devastrator25902",
+        label: "YouTube",
+        icon: FaYoutube,
     },
     {
         href: "mailto:abhiroop.m25902@gmail.com",

@@ -20,6 +20,18 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Writing posts
+
+Name posts `YYYY_MM_DD_<slug>.mdx`, for example `2026_12_30_hello_world.mdx`.
+Each post exports `metadata` with a `title` and `description` following
+`PostMetadata` in `app/data/writing.ts`. The filename supplies the URL and the
+publication date. The site displays the month and year, such as `Dec 2026`.
+
+Preview posts from `content/writing/` at `/writing/<filename-without-mdx>` with
+`npm run dev`. Uncommitted posts appear in the local Writing archive.
+GitHub rollouts build from a Git commit. Deployments from local source can
+include uncommitted posts.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

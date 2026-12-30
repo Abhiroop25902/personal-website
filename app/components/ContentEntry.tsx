@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { ReactNode } from "react";
 
 type ContentEntryProps = {
@@ -15,16 +16,18 @@ export default function ContentEntry({
   as: Heading = "h3",
   className,
 }: ContentEntryProps) {
+  const TitleLink = href?.startsWith("/") && !href.startsWith("//") ? Link : "a";
+
   return (
     <div className={className}>
       <Heading className="text-xl font-medium tracking-tight">
         {href ? (
-          <a
+          <TitleLink
             href={href}
             className="rounded-sm underline decoration-foreground/25 underline-offset-4 hover:decoration-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground"
           >
             {title}
-          </a>
+          </TitleLink>
         ) : (
           title
         )}

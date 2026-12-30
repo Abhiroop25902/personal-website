@@ -19,10 +19,10 @@ export default function ContentSection({
     <section
       aria-labelledby={labelledBy}
       aria-label={labelledBy ? undefined : title}
-      className="mt-10"
+      className="mt-8"
     >
       {showHeading && (
-        <h2 id={headingId} className="mb-6 text-2xl font-semibold tracking-tight">
+        <h2 id={headingId} className="mb-4 text-3xl font-semibold tracking-tight">
           {title}
         </h2>
       )}
