@@ -1,9 +1,10 @@
 import Link from "next/link";
-import type { ReactNode } from "react";
+import type { HTMLAttributeAnchorTarget, ReactNode } from "react";
 
 type ContentEntryProps = {
   title: string;
   href?: string;
+  target?: HTMLAttributeAnchorTarget;
   description: ReactNode;
   as?: "h2" | "h3";
   className?: string;
@@ -12,6 +13,7 @@ type ContentEntryProps = {
 export default function ContentEntry({
   title,
   href,
+  target,
   description,
   as: Heading = "h3",
   className,
@@ -24,6 +26,7 @@ export default function ContentEntry({
         {href ? (
           <TitleLink
             href={href}
+            target={target}
             className="rounded-sm underline decoration-foreground/25 underline-offset-4 hover:decoration-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground"
           >
             {title}

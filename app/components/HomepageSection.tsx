@@ -5,7 +5,7 @@ import ContentSection from "@/app/components/ContentSection";
 
 type HomepageEntry = Pick<
   ComponentProps<typeof ContentEntry>,
-  "title" | "href" | "description"
+  "title" | "href" | "description" | "target"
 >;
 
 type HomepageSectionProps = {
@@ -25,13 +25,13 @@ export default function HomepageSection({
     <ContentSection title={title} headingId={headingId}>
       {entries.length > 0 && (
         <ul role="list" className="space-y-6">
-          {entries.map(({ title, href, description }, index) => (
+          {entries.map(({ title, href, description, target }, index) => (
             <li
               key={href ?? title}
               className="motion-enter"
               style={{ animationDelay: `${120 + index * 60}ms` }}
             >
-              <ContentEntry title={title} href={href} description={description} />
+              <ContentEntry title={title} href={href} description={description} target={target} />
             </li>
           ))}
         </ul>

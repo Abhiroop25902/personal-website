@@ -3,13 +3,14 @@ import ContentEntry from "@/app/components/ContentEntry";
 import ContentSection from "@/app/components/ContentSection";
 import TimelineReveal from "@/app/components/TimelineReveal";
 
-type ArchiveEntry = {
+export type ArchiveEntry = {
   title: string;
   href?: string;
+  target?: "_blank";
   dateTime?: string;
   displayDate: string;
   description: string;
-  supportingLinks?: { label: string; href: string }[];
+  supportingLinks?: { label: string; href: string; target?: "_blank" }[];
   supportingLinksLayout?: "columns";
 };
 
@@ -57,6 +58,7 @@ export default function ArchivePage({
                   className="mt-2"
                   title={entry.title}
                   href={entry.href}
+                  target={entry.target}
                   description={entry.description}
                 />
                 {entry.supportingLinks?.length ? (
@@ -73,6 +75,7 @@ export default function ArchivePage({
                       <li key={link.href}>
                         <a
                           href={link.href}
+                          target={link.target}
                           aria-label={`${entry.title}: ${link.label}`}
                           className={`${
                             entry.supportingLinksLayout === "columns"

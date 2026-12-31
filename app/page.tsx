@@ -61,6 +61,7 @@ export default function Home() {
               title:
                 "Detection of Cipher Types Using Machine Learning Techniques",
               href: "https://link.springer.com/chapter/10.1007/978-981-99-3734-9_25",
+              target: "_blank",
               description: (
                 <>
                   Computational Intelligence in Pattern Recognition | Springer | {" "}
